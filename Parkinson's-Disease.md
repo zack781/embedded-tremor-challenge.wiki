@@ -6,10 +6,15 @@ This disease was named after James Parkinson, English physician, who had provide
 Dopamine is responsible for letting the brain control our movements
 In the case of being being afflicted by the disease, neurons in the (**place here zone of the brain**) that synthesize dopamine die. 
 
-According to the Parkinson's Foundation 
-The average age a person gets Parkinson's disease is of around 60 years old
+According to the Parkinson's Foundation, about 10 million people worldwide are affected by Parkinson's disease.
 
-The most common symptoms of Parkinson's disease are the loss of control over the limbs, the jaw, or the head, causing tremors, which are involuntary, rhythmic trembling; muscle stiffness; slowness of movement; or impaired balance and coordination. [1]
+Age is the principal cause for Parkinson's Disease. The average age a person gets Parkinson's is around 60 years old.
+While genetics can play a role in Parkinson's disease, it is not typically inherited in a straightforward Mendelian fashion. The cases where genetics are involved are often when the patient is younger than 50 years old, linked to genetic mutations transferred through the family.
+Some other causes for Parkinson's disease are suspected, such as environmental causes, linked to the use of pesticides
+
+Nevertheless, it has been observed that Parkinson's disease is more common among men, but the reasons for such a disparity are not fully understood.
+
+The most common symptoms of Parkinson's disease are the loss of control over the limbs, the jaw, or the head, causing tremors, which are involuntary, rhythmic trembling; muscle stiffness; slowness of movement; or impaired balance and coordination.[1]
 
 Tremors can vary in severity, frequency and amplitude. (See next page on the mathematical analysis of tremors)
 
@@ -24,4 +29,8 @@ In this image we can see the effects of giving a patient dopamine. The green zon
 # **Bibliography**
 [1] Parkinson’s Disease: Causes, Symptoms, and Treatments, National Institute of Aging, https://www.nia.nih.gov/health/parkinsons-disease/parkinsons-disease-causes-symptoms-and-treatments#causes
 
+[] Connaissez-vous la maladie de Parkinson ?, France 3 Provence-Alpes-Côte d'Azur, https://youtu.be/MlNxu9nZuU0?si=nOeVd1_2EnP-KR2U
+
 [] "Ma thèse en 1680 secondes" - Soutenance de thèse publique de Yohann Thenaisie - UNIL, https://youtu.be/rbdfAtf4cOs?si=dQvPoRadsIrXpZd7
+
+[] C'est quoi la maladie de Parkinson ?, France Parkinson, https://youtu.be/yuWWclOa9J8?si=qX9w3hPTZx6_F-KQ
