@@ -1,0 +1,27 @@
+# **Introduction**
+Parkinson's disease is a progressive neurological
+
+This disease was named after James Parkinson, English physician, who had provided foundations for understanding "shaking palsy", which we know now as Parkinson's disease.
+
+Dopamine is responsible for letting the brain control our movements
+In the case of being being afflicted by the disease, neurons in the (**place here zone of the brain**) that synthesize dopamine die. 
+
+According to the Parkinson's Foundation 
+The average age a person gets Parkinson's disease is of around 60 years old
+
+The most common symptoms of Parkinson's disease are the loss of control over the limbs, the jaw, or the head, causing tremors, which are involuntary, rhythmic trembling; muscle stiffness; slowness of movement; or impaired balance and coordination. [1]
+
+Tremors can vary in severity, frequency and amplitude. (See next page on the mathematical analysis of tremors)
+
+The symptoms of Parkinson's disease can vary among individuals and can fluctuate over time. Some patients experience symptoms continuously, while others may have periods where symptoms are less pronounced or even temporarily disappear. This fluctuation in symptoms is often referred to as "on-off" phenomenon.
+
+Among the first treatments of dopamine were given as dopamine supplements that 
+
+<img width="579" alt="Screenshot 2024-04-13 at 8 13 56 PM" src="https://github.com/zack781/embedded-tremor-challenge/assets/166949347/82e52559-7573-481d-b5e1-a69051de4185">
+In this image we can see the effects of giving a patient dopamine. The green zone represents the state in which the patient regains control of their body and behave normally. When the brain receives the peak amount of dopamine, it is at an excess of dose, whence the patient begins to perform involuntary movements (different 
+
+***
+# **Bibliography**
+[1] Parkinson’s Disease: Causes, Symptoms, and Treatments, National Institute of Aging, https://www.nia.nih.gov/health/parkinsons-disease/parkinsons-disease-causes-symptoms-and-treatments#causes
+
+[] "Ma thèse en 1680 secondes" - Soutenance de thèse publique de Yohann Thenaisie - UNIL, https://youtu.be/rbdfAtf4cOs?si=dQvPoRadsIrXpZd7
