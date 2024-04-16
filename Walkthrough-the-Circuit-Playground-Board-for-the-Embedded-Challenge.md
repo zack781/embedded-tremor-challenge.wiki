@@ -13,6 +13,9 @@ It will add the header file that gives you access to all the functionalities of 
 > find in PIO > libdeps : you'll find a whole bunch of things added (accelerometer is the ILI9341)
 Alternatively, follow instructions at this website to include it in your project: https://registry.platformio.org/libraries/adafruit/Adafruit%20Circuit%20Playground/installation
 
+Code in the library
+https://github.com/adafruit/Adafruit_CircuitPlayground/tree/master
+
 check out the "Hello_Accelerometer", you will find the set up for the accelerometer!
 
 Find a way to configure Z such that it calibrates it to the height of the board.
