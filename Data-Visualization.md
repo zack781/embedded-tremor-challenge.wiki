@@ -6,17 +6,29 @@ To plot, you println the data you want directly under
 
 Ex:
 setup()
+
 {
+
 Serial.begin(115200);
+
 }
+
 int data = 0;
+
 loop()
+
 {
+
 data++;
+
 Serial.print(">MyGraph:");
+
 Serial.println(data);
+
 delay(100);
+
 }
+
 That prints a y = x function.
 
 
