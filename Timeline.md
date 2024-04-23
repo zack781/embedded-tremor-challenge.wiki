@@ -19,13 +19,17 @@ Sunday (04/28)
 - Finish researching FFT and know how to use it
 - Figure out if we need a band pass filter?
 - Have a design for the strap (materials, parts, drawings, ...)
+
 Tuesday (04/30)
 - Have a way to 
+
 Sunday (05/05)
 - FFT should be functioning in real-time and output should be displayed in Teleplot
 - 
+
 Tuesday (05/07) 90% of work should be done by this point
 - Functioning Strap
 - 
+
 Sunday (05/12)
-- 
+- ..
