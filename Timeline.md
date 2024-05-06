@@ -55,6 +55,7 @@ Sunday (05/12)
 - [ ] Edit the 1-min video
 - [ ] Working 3D-print
 - [ ] More debugging and trying to improve performance
+- [ ] Take into account duration of trembling
 
 Monday (05/13)
 - [ ] Project should be submitted by midnights
