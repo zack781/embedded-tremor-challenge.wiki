@@ -16,7 +16,7 @@ Creative Aspects:
 Due date: 05/14
 
 Sunday (04/28)
-- Moving Average
+[ ] Moving Average
 - Finish researching FFT and know how to use it
 - Figure out if we need a band pass filter?
 - Have a design for the strap (materials, parts, drawings, ...)
