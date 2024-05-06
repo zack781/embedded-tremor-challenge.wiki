@@ -14,6 +14,7 @@ Creative Aspects:
 - More ideas to come
 
 Due date: 05/14
+
 Sunday (04/28)
 - Moving Average
 - Finish researching FFT and know how to use it
