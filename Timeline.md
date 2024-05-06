@@ -41,18 +41,20 @@ Monday (05/06)
 Tuesday (05/07) 
 - [ ] 90% of work should be done by this point
 - [ ] **Start planning the video**
-- [ ] More debugging and trying to improve performance
 - [ ] More 3d printing if needed
 - [ ] Band Pass Filter Implemented
 - [ ] CAD is done
 
 Thursday (05/09)
 - [ ] First 3D-print
+- [ ] Percentage Mapping
+- [ ] Visual indication with NeoPixels and Sound
 
 Sunday (05/12)
 - [ ] Final checks
 - [ ] Edit the 1-min video
 - [ ] Working 3D-print
+- [ ] More debugging and trying to improve performance
 
 Monday (05/13)
 - [ ] Project should be submitted by midnights
